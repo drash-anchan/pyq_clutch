@@ -251,15 +251,15 @@ We welcome contributions from MIT Manipal students and alumni! See [CONTRIBUTING
 <!-- ANALYTICS:START -->
 | Metric | All-Time Total |
 |---|---:|
-| **Unique Visitors** | 1,543 |
-| **Total Pageviews** | 8,150 |
-| **PDF Preview Views** | 8,706 |
-| **PDF Downloads** | 5,158 |
+| **Unique Visitors** | 1,544 |
+| **Total Pageviews** | 8,174 |
+| **PDF Preview Views** | 8,724 |
+| **PDF Downloads** | 5,174 |
 | **GitHub Contributor Clicks** | 8 |
 | **Email Submission Clicks** | 4 |
-| **Subject Explorations** | 11,635 |
+| **Subject Explorations** | 11,670 |
 
-*Last synchronized via PostHog on 2026-12-25 UTC • All-time cumulative telemetry • Updated daily by GitHub Actions.*
+*Last synchronized via PostHog on 2026-12-26 UTC • All-time cumulative telemetry • Updated daily by GitHub Actions.*
 <!-- ANALYTICS:END -->
 
 ###  Analytics Philosophy & Security
